@@ -1,0 +1,11 @@
+{
+    "name": "Service Add-In Sample",
+    "supportEmail": "yourSupportEmail@company.com",
+    "version": "1.0.0",
+    "items": [
+        {
+            "serviceName": "Service Add-In Sample",
+            "serviceSrc": "serviceAddin.js"
+        }
+    ]
+}

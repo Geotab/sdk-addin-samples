@@ -1,0 +1,10 @@
+{
+    "name": "addin-service-sample",
+    "version": "1.0.0",
+    "description": "Sample MyGeotab Service Add-In demonstrating WebWorker background services",
+    "main": "serviceAddin.js",
+    "scripts": {
+        "test": "node --test"
+    },
+    "license": "MIT"
+}
