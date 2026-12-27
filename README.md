@@ -124,3 +124,11 @@ This example demonstrates how to send a message to a device, turning the IOX on 
 This example demonstrates an add-in button on the vehicle page which pulls the currently selected vehicle Id from state. The Id is used to redirect to the engine data profile page to examine the vehicle's recorded engine speed, voltage and fuel used.
 
 [Source](https://github.com/Geotab/sdk-addin-samples/tree/master/addin-engine-data-button)
+
+## MyGeotab Service Add-In Examples
+
+### Service Add-In Sample
+
+This example demonstrates a background MyGeotab Service Add-In running in a WebWorker, using the `api`, `page`, `localStorage`, and `notifications` services.
+
+[Source](https://github.com/Geotab/sdk-addin-samples/tree/master/addin-service-sample)
